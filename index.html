@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechPulse Conference</title>
+ 
+</head>
+<body>
+<header>
+    <h1>TechPulse Conference</h1>
+    <nav aria-label="Conference sections">
+      <ul>
+        <li><a href="#hero">Hero</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#speakers">Speakers</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#registration">Registration</a></li>
+        <li><a href="#location">Location</a></li>
+        <li><a href="#footer">Footer</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+   <section id="hero" aria-labelledby="hero-heading">
+      <h2 id="hero-heading">Welcome to TechPulse Conference</h2>
+      <video controls preload="none" poster="/imgs/boster.png" width="250" height="300">
+        <source src="/Videos/Video1.mp4" type="video/mp4">
+        <track kind="captions" src="captions.vtt" srclang="en" label="English">
+        Your browser does not support the video tag.
+      </video>
+      <p>Join us on <mark>December 15, 2026</mark> for a full day of technology talks and workshops.</p>
+    </section>
+    <section id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About TechPulse Conference</h2>
+      <blockquote>
+        Bringing together developers, designers, and technology leaders to share practical insights and shape the future of software.
+      </blockquote>
+      <p>As our organizers often say, <q>Great technology starts with clear ideas and inclusive design.</q></p>
+      <p>
+        Track details:
+        https://techpulseconference.example.com/sessions/<wbr>workshops/<wbr>artificial-intelligence-track/<wbr>accessibility-fundamentals
+      </p>
+    </section>
+    <section id="speakers" aria-labelledby="speakers-heading">
+      <h2 id="speakers-heading">Speakers</h2>
+
+      <article>
+        <h3><bdi>أحمد منصور</bdi></h3>
+        <figure>
+          <img src="imgs/speaker1.png" alt="Portrait of Ahmed Mansour, Frontend Architect" width="150" height="150">
+          <figcaption>Frontend Architect — Building accessible web interfaces.</figcaption>
+        </figure>
+        <p>Specializes in inclusive UI engineering and accessible web components.</p>
+      </article>
+
+      <article>
+        <h3><bdi>Kareem Adel</bdi></h3>
+        <figure>
+          <img src="imgs/speaker2.png" alt="Portrait of Kareem Adel, Cloud Engineer" width="150" height="150">
+          <figcaption>Cloud Engineer — Designing resilient distributed systems.</figcaption>
+        </figure>
+        <p>Focuses on high-availability cloud infrastructure and scalable services.</p>
+      </article>
+
+      <article>
+        <h3><bdi>Salem Hassan</bdi></h3>
+        <figure>
+          <img src="imgs/speaker3.png" alt="Portrait of Salem Hassan, QA Lead" width="150" height="150">
+          <figcaption>QA Lead — Automated testing in modern teams.</figcaption>
+        </figure>
+        <p>Leads end-to-end test automation and quality assurance workflows.</p>
+      </article>
+    </section>
+    <section id="schedule" aria-labelledby="schedule-heading">
+      <h2 id="schedule-heading">Schedule</h2>
+
+      <dl>
+        <dt>09:30 AM</dt>
+        <dd>Accessible Web Interfaces at Scale</dd>
+
+        <dt>11:00 AM</dt>
+        <dd>Resilient Cloud Architecture</dd>
+
+        <dt>01:30 PM</dt>
+        <dd>Automated Testing in Modern Teams</dd>
+
+        <dt>03:00 PM</dt>
+        <dd>WCAG &amp; Semantic HTML5 in Practice</dd>
+      </dl>
+
+      <aside role="note" aria-label="Venue notes">
+        <h3>Venue Notes</h3>
+        <p>Doors open at 08:30 AM. Accessible seating and complimentary Wi-Fi are available throughout the main hall.</p>
+      </aside>
+    </section>
+    <section id="registration" aria-labelledby="registration-heading">
+      <h2 id="registration-heading">Registration</h2>
+
+      <form action="#registration" method="POST" target="_blank">
+        <!-- Group 1: Attendee Account & Contact Info -->
+        <div class="form-group attendee-info">
+          <h3>Attendee Details</h3>
+
+          <input type="hidden" id="event-code" name="event_code" value="TECHPULSE2026">
+
+          <div>
+            <label for="full-name">Full Name:</label>
+            <input type="text" id="full-name" name="full_name" placeholder="Enter your full name" minlength="3" maxlength="80" autofocus required>
+          </div>
+
+          <div>
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="techpulseconference@gmail.com" required>
+          </div>
+
+          <div>
+            <label for="password">Badge Passcode:</label>
+            <input type="password" id="password" name="password" placeholder="Create a passcode" minlength="6" maxlength="32">
+          </div>
+
+          <div>
+            <label for="portfolio-url">Portfolio or LinkedIn URL:</label>
+            <input type="url" id="portfolio-url" name="portfolio_url" placeholder="https://example.com">
+          </div>
+
+          <div>
+            <label for="session-search">Search Topics:</label>
+            <input type="search" id="session-search" name="session_search" list="topic-suggestions" placeholder="Search sessions...">
+            <datalist id="topic-suggestions">
+              <option value="Accessibility">
+              <option value="Cloud Architecture">
+              <option value="Test Automation">
+              <option value="Semantic HTML5">
+            </datalist>
+          </div>
+
+          <div>
+            <label for="event-ref">Reference ID:</label>
+            <input type="text" id="event-ref" name="event_ref" value="TP-2026-01" readonly>
+          </div>
+
+          <div>
+            <label for="vip-code">VIP Voucher (Unavailable):</label>
+            <input type="text" id="vip-code" name="vip_code" value="VIP-CLOSED" disabled>
+          </div>
+        </div>
+        <div class="form-group session-preferences">
+          <h3>Schedule &amp; Preferences</h3>
+
+          <div>
+            <label for="arrival-date">Arrival Date:</label>
+            <input type="date" id="arrival-date" name="arrival_date" min="2026-12-14" max="2026-12-16" value="2026-12-15">
+          </div>
+
+          <div>
+            <label for="arrival-time">Preferred Check-in Time:</label>
+            <input type="time" id="arrival-time" name="arrival_time" value="08:30">
+          </div>
+
+          <div>
+            <label for="guests-count">Number of Passes:</label>
+            <input type="number" id="guests-count" name="guests_count" min="1" max="5" step="1" value="1">
+          </div>
+
+          <div>
+            <label for="experience-level">Experience Level (1–10):</label>
+            <input type="range" id="experience-level" name="experience_level" min="1" max="10" step="1" value="5">
+          </div>
+
+          <div>
+            <label for="badge-color">Lanyard Color:</label>
+            <input type="color" id="badge-color" name="badge_color" value="#1e3a8a">
+          </div>
+
+          <div>
+            <label for="resume-file">Upload Speaker Bio / CV:</label>
+            <input type="file" id="resume-file" name="resume_file">
+          </div>
+        </div>
+        <div class="form-group tickets-workshops">
+          <h3>Tickets, Workshops &amp; Notes</h3>
+
+          <div>
+            <p>Ticket Type:</p>
+            <input type="radio" id="ticket-standard" name="ticket_type" value="standard" checked>
+            <label for="ticket-standard">Standard Pass</label>
+
+            <input type="radio" id="ticket-student" name="ticket_type" value="student">
+            <label for="ticket-student">Student Pass</label>
+
+            <input type="radio" id="ticket-workshop" name="ticket_type" value="workshop">
+            <label for="ticket-workshop">All-Access + Workshops</label>
+          </div>
+
+          <div>
+            <p>Workshops:</p>
+            <input type="checkbox" id="ws-a11y" name="workshops" value="accessibility">
+            <label for="ws-a11y">Accessible UI Lab</label>
+
+            <input type="checkbox" id="ws-testing" name="workshops" value="testing">
+            <label for="ws-testing">Automated Testing Lab</label>
+
+            <input type="checkbox" id="ws-cloud" name="workshops" value="cloud">
+            <label for="ws-cloud">Cloud Deployment Lab</label>
+          </div>
+
+          <div>
+            <label for="primary-track">Primary Track:</label>
+            <select id="primary-track" name="primary_track">
+              <optgroup label="Frontend &amp; UX">
+                <option value="accessibility" selected>Accessibility &amp; WCAG</option>
+                <option value="design-systems">Design Systems</option>
+              </optgroup>
+              <optgroup label="Backend &amp; Quality">
+                <option value="cloud">Resilient Cloud</option>
+                <option value="qa">Test Automation</option>
+              </optgroup>
+            </select>
+          </div>
+
+          <div>
+            <label for="notes">Additional Notes:</label>
+            <textarea id="notes" name="notes" rows="4" cols="40" placeholder="Any accessibility or dietary notes..."></textarea>
+          </div>
+        </div>
+        <div class="form-actions">
+          <input type="submit" value="Submit Registration">
+          <input type="reset" value="Reset Form">
+          <button type="button" onclick="alert('Need help? Contact techpulseconference@gmail.com')">Need Help?</button>
+        </div>
+      </form>
+    </section>
+    <section id="location" aria-labelledby="location-heading">
+      <h2 id="location-heading">Location</h2>
+      <p>
+        TechPulse Innovation Center — Contact:
+        <a href="mailto:techpulseconference@gmail.com">techpulseconference@gmail.com</a>
+      </p>
+      <iframe
+        title="TechPulse Conference Venue Map"
+        src="https://www.openstreetmap.org/export/embed.html?bbox=31.2200%2C30.0300%2C31.2500%2C30.0550&amp;layer=mapnik"
+        width="400"
+        height="250">
+      </iframe>
+    </section>
+  </main>
+  <footer id="footer">
+    <p>&copy; 2026 Raghad — TechPulse Conference. All rights reserved.</p>
+
+    <pre><code>&lt;section id="about"&gt;
+  &lt;h2&gt;About TechPulse Conference&lt;/h2&gt;
+&lt;/section&gt;</code></pre>
+
+    <audio controls>
+      <source src="Audio/Audio.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+  </footer>
+</body>
+</html>
